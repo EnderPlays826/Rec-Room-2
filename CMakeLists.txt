@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.15)
+project(rr2_physics CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(rr2-physics physics_server.cpp)
+if(WIN32)
+  target_link_libraries(rr2-physics ws2_32)
+endif()
